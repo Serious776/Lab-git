@@ -1,1 +1,1 @@
-# Lab Git - Nguyen Van A
+# Lab DevOps - Git Assignment
